@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-elicitation-url-phish-guard"
+version = "0.1.0"
+description = "Audits MCP elicitation URL-mode requests for punycode IDN homographs, non-HTTPS schemes, IP-literal hosts, open-redirect parameters, and domain allowlists"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+mcp-elicitation-url-phish-guard = "mcp_elicitation_url_phish_guard.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["mcp_elicitation_url_phish_guard*"]
